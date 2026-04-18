@@ -4,8 +4,8 @@
   "description": "",
   "main": "server.js",
   "scripts": {
-    "start": "set UV_THREADPOOL_SIZE=8&& node server.js",
-    "dev": "set UV_THREADPOOL_SIZE=8&& nodemon server.js"
+    "start": "node init && set UV_THREADPOOL_SIZE=8&& node server.js",
+    "dev": "node init && set UV_THREADPOOL_SIZE=8&& nodemon server.js"
   },
   "keywords": [],
   "author": "",
